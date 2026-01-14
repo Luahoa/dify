@@ -1,0 +1,28 @@
+identity:
+  name: slack
+  author: Dify
+  label:
+    en_US: Slack
+    zh_Hans: Slack
+    pt_BR: Slack
+  icon: icon.svg
+description:
+  en_US: Interact with Slack workspaces.
+  zh_Hans: 与 Slack 工作区交互。
+  pt_BR: Interaja com workspaces do Slack.
+credentials_for_provider:
+  bot_token:
+    type: secret-input
+    required: true
+    label:
+      en_US: Bot User OAuth Token
+      zh_Hans: Bot User OAuth Token
+      pt_BR: Bot User OAuth Token
+    placeholder:
+      en_US: xoxb-your-token
+      zh_Hans: xoxb-your-token
+      pt_BR: xoxb-your-token
+    help:
+      en_US: Get your Bot User OAuth Token from Slack App configuration (OAuth & Permissions).
+      zh_Hans: 从 Slack 应用配置（OAuth 和权限）中获取您的 Bot User OAuth Token。
+      pt_BR: Obtenha seu Bot User OAuth Token na configuração do aplicativo Slack (OAuth e Permissões).

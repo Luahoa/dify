@@ -1,0 +1,24 @@
+identity:
+  name: market_news
+  author: Dify
+  label:
+    en_US: Market News
+    zh_Hans: 市场新闻
+    pt_BR: Notícias do Mercado
+  icon: icon.svg
+description:
+  en_US: Get stock specific news or general market news from CafeF.
+  zh_Hans: 获取特定股票新闻或来自 CafeF 的一般市场新闻。
+  pt_BR: Obtenha notícias específicas de ações ou notícias gerais do mercado do CafeF.
+parameters:
+  - name: symbol
+    type: string
+    required: false
+    label:
+      en_US: Stock Symbol
+      zh_Hans: 股票代码
+      pt_BR: Símbolo da Ação
+    description:
+      en_US: Optional. If provided, fetches news for this stock. If empty, fetches general market news.
+      zh_Hans: 可选。如果提供，获取该股票的新闻。如果为空，获取一般市场新闻。
+      pt_BR: Opcional. Se fornecido, busca notícias para esta ação. Se vazio, busca notícias gerais do mercado.

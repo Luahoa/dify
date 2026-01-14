@@ -1,0 +1,24 @@
+identity:
+  name: stock_price
+  author: Dify
+  label:
+    en_US: Stock Price
+    zh_Hans: 股票价格
+    pt_BR: Preço da Ação
+  icon: icon.svg
+description:
+  en_US: Get the latest stock price for a given ticker symbol in Vietnam Market.
+  zh_Hans: 获取越南市场指定股票代码的最新股价。
+  pt_BR: Obtenha o preço mais recente das ações para um determinado símbolo no mercado do Vietnã.
+parameters:
+  - name: symbol
+    type: string
+    required: true
+    label:
+      en_US: Stock Symbol
+      zh_Hans: 股票代码
+      pt_BR: Símbolo da Ação
+    description:
+      en_US: The ticker symbol (e.g., FPT, VIC, VNM).
+      zh_Hans: 股票代码（例如：FPT, VIC, VNM）。
+      pt_BR: O símbolo da ação (por exemplo, FPT, VIC, VNM).
