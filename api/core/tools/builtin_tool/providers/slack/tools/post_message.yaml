@@ -1,0 +1,35 @@
+identity:
+  name: post_message
+  author: Dify
+  label:
+    en_US: Post Message
+    zh_Hans: 发送消息
+    pt_BR: Enviar Mensagem
+  icon: icon.svg
+description:
+  en_US: Send a message to a Slack channel.
+  zh_Hans: 发送消息到 Slack 频道。
+  pt_BR: Envie uma mensagem para um canal do Slack.
+parameters:
+  - name: channel
+    type: string
+    required: true
+    label:
+      en_US: Channel Name/ID
+      zh_Hans: 频道名称/ID
+      pt_BR: Nome/ID do Canal
+    description:
+      en_US: The channel to post to (e.g. #general or C123456).
+      zh_Hans: 要发送的频道（例如 #general 或 C123456）。
+      pt_BR: O canal para postar (por exemplo, #general ou C123456).
+  - name: text
+    type: string
+    required: true
+    label:
+      en_US: Message Text
+      zh_Hans: 消息内容
+      pt_BR: Texto da Mensagem
+    description:
+      en_US: The content of the message.
+      zh_Hans: 消息内容。
+      pt_BR: O conteúdo da mensagem.

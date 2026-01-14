@@ -1,0 +1,24 @@
+identity:
+  name: stock_info
+  author: Dify
+  label:
+    en_US: Stock Info
+    zh_Hans: 股票信息
+    pt_BR: Informações da Ação
+  icon: icon.svg
+description:
+  en_US: Get company overview information for a given ticker symbol.
+  zh_Hans: 获取指定股票代码的公司概览信息。
+  pt_BR: Obtenha informações gerais da empresa para um determinado símbolo de ação.
+parameters:
+  - name: symbol
+    type: string
+    required: true
+    label:
+      en_US: Stock Symbol
+      zh_Hans: 股票代码
+      pt_BR: Símbolo da Ação
+    description:
+      en_US: The ticker symbol (e.g., FPT, VIC).
+      zh_Hans: 股票代码（例如：FPT, VIC）。
+      pt_BR: O símbolo da ação (por exemplo, FPT, VIC).

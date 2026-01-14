@@ -1,0 +1,12 @@
+identity:
+  name: vietnam_stock
+  author: Dify
+  label:
+    en_US: Vietnam Stock
+    zh_Hans: 越南股市
+    pt_BR: Ações Vietnã
+  icon: icon.svg
+description:
+  en_US: Tools for Vietnam Stock Market (vnstock)
+  zh_Hans: 越南股市工具 (vnstock)
+  pt_BR: Ferramentas para o Mercado de Ações do Vietnã (vnstock)
